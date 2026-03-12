@@ -1,0 +1,1592 @@
+[
+  {
+    "id": "semi-circle",
+    "name": "Semi Circle Feast",
+    "displayName": "Semi Circle Feast",
+    "city": "Singapore",
+    "competitive": false,
+    "stations": [
+      {
+        "number": 1,
+        "station": "Bishan",
+        "selection": "Thai",
+        "link": "https://www.facebook.com/matathai/",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 2,
+        "station": "Marymount",
+        "selection": "TBD",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 3,
+        "station": "Caldecott",
+        "selection": "TBD",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 4,
+        "station": "Botanic Gardens",
+        "selection": "La Petite Cuisine",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 5,
+        "station": "Farrer Road",
+        "selection": "TBD",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 6,
+        "station": "Holland Village",
+        "selection": "TBD",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 7,
+        "station": "Buona Vista",
+        "selection": "TBD",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 8,
+        "station": "one-north",
+        "selection": "TBD",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 9,
+        "station": "Kent Ridge",
+        "selection": "TBD",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 10,
+        "station": "Haw Par Villa",
+        "selection": "TBD",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 11,
+        "station": "Pasir Panjang",
+        "selection": "TBD",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 12,
+        "station": "Labrador Park",
+        "selection": "TBD",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 13,
+        "station": "Telok Blangah",
+        "selection": "TBD",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 14,
+        "station": "Harbourfront",
+        "selection": "TBD",
+        "picker": "Eugene",
+        "ratings": {}
+      }
+    ]
+  },
+  {
+    "id": "ew-line",
+    "name": "East-West Line",
+    "displayName": "East-West Line",
+    "city": "Singapore",
+    "competitive": false,
+    "stations": [
+      {
+        "number": 1,
+        "station": "Pasir Ris",
+        "selection": "Arnold's Chicken",
+        "link": "http://eatwithroy.com/2014/04/14/the-five-rabbits-bistro-bar-pasir-ris-singapore/",
+        "notes": "http://eatwithroy.com/2014/04/14/the-five-rabbits-bistro-bar-pasir-ris-singapore/ 201 Pasir Ris Road. Tel: 6581 0842             OR                  http://www.hungrygowhere.com/singapore/arnold_s_fri",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 2,
+        "station": "Tampines",
+        "selection": "Miam Miam (T1)",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 3,
+        "station": "Simei",
+        "selection": "Xing Ji Wanton Mee",
+        "notes": "#01-35, Tampines Round Market and Food Centre, 137 Tampines Street 11, 521137",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 4,
+        "station": "Tanah Merah",
+        "selection": "Bak Kut Teh, Cheng Teng, Ayam Penyet, Japanaese Beef Don",
+        "notes": "Simpang Bedok or Bedok Corner (Soon Huat Bak Kut Teh (Bedok)) SHENG JI\n\nWhat: This stall sells claypot frog porridge and barbecued seafood. Prices for the frog porridge start at $8, while seafood favo",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 5,
+        "station": "Bedok",
+        "selection": "Bedok Interchange Chee Kweh",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 6,
+        "station": "Kembangan",
+        "selection": "RICE AND FRIESZXZZXXZX!!!!!",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 7,
+        "station": "Eunos",
+        "selection": "Curry Puff",
+        "notes": "Epok Epok Central: #01-09, Eunos Crescent Market and Food Centre, 4A Eunos Crescent, 402004",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 8,
+        "station": "Paya Lebar",
+        "selection": "Poon Nah City Home Made Noodle",
+        "notes": "City Plaza Food Court",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 9,
+        "station": "Aljunied",
+        "selection": "Penang Seafood Restaurant",
+        "notes": "76 Geylang, Lorong 25A, 388258 Singapore",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 10,
+        "station": "Kallang",
+        "selection": "Turtle Soup, Hor fun",
+        "notes": "if 11AM: Lorong 21 Geylang, 29 Lorong Bachok, 387791    otherwise, beef hor fun, ask mum",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 11,
+        "station": "Lavender",
+        "selection": "Mei Xiang Black & White Fish Soup",
+        "notes": "Berseh Food Centre, \n166 Jalan Besar #02-44,\n Singapore 208877",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 12,
+        "station": "Bugis",
+        "selection": "Ji De Chi 记得吃 (Liang Seah) - Chinese Dessert",
+        "notes": "8 Liang Seah Street #01-03 S(189029)",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 13,
+        "station": "City Hall",
+        "selection": "A - Roy Thai",
+        "notes": "Thai Restaurant\nAddress: 109 North Bridge Rd, Funan, Singapore 179097\nPhone:+65 6338 3880",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 14,
+        "station": "Raffles Place",
+        "selection": "Platypus Lobster Shack",
+        "notes": "3 Pickering Street\n#01-31 Nankin Row",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 15,
+        "station": "Tanjong Pagar",
+        "selection": "China Street Hainanese Curry Rice",
+        "notes": "Maxwell Food Centre, 1, Kadayanallur Street, #01-68, Singapore, 069184",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 16,
+        "station": "Outram Park",
+        "selection": "Outram Park Char Kway Teow",
+        "notes": "Outram Park Fried Kway Teow Mee\nHong Lim Market and Food Centre\nBlk 531A, Stall 02-17\nMon – Sat: 6am to 4.30pm\nClosed Sun and PH",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 17,
+        "station": "Tiong Bahru",
+        "selection": "TBD",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 18,
+        "station": "Redhill",
+        "selection": "Goreng Pisang and 3-in1 deep fried nian gao",
+        "notes": "85 Redhill Lane\nSingapore 150085 (4th row from the front)",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 19,
+        "station": "Queenstown",
+        "selection": "TBD",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 20,
+        "station": "Commonwealth",
+        "selection": "Coocci Contemporary Japanese",
+        "notes": "Blk 117 Commonwealth Drive #01-727 Singapore 140117",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 21,
+        "station": "Buona Vista",
+        "selection": "Guan Kee Fried Kway Teow",
+        "notes": "Ghim Moh Market\n20 Ghim Moh Rd",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 22,
+        "station": "Dover",
+        "selection": "TBD",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 23,
+        "station": "Clementi",
+        "selection": "Tanglin Halt Western Stall",
+        "notes": "Clementi Market and Food Centre.",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 24,
+        "station": "Jurong East",
+        "selection": "Koo Kee Yong Tow Foo Mee",
+        "notes": "10 Jurong East Street 12, #01-01 Jurong East MRT, Singapore 609690",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 25,
+        "station": "Chinese Garden",
+        "selection": "Even the heat could not deter me from trying out this bowl of laksa. The gravy was just nice, not too thick and was very fragrant. The taste the coconut milk was very much present yet did not make me feel gelat. The chilli added a good amount of spice to it. Served with thick bee hoon, to which the gravy clung on nicely, this is quite the well-balanced bowl of laksa.",
+        "notes": "Jurong East Avenue 1 Block 347 Market and Food Centre\n347 Jurong East Ave 1\n600347",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 26,
+        "station": "Lakeside",
+        "selection": "Boon Lay Power Nasi Lemak (Boon Lay)",
+        "notes": "#01-06, Boon Lay Place Market and Food Centre, 221 Boon Lay Place, 641221",
+        "picker": "Derhui",
+        "ratings": {}
+      },
+      {
+        "number": 27,
+        "station": "Boon Lay",
+        "selection": "Hee Kee Desserts",
+        "notes": "#03-54/55, Jurong Point, 63 Jurong West Central 3, 648331",
+        "picker": "Thomas",
+        "ratings": {}
+      },
+      {
+        "number": 28,
+        "station": "Pioneer",
+        "selection": "eat anything possible there",
+        "picker": "Eugene",
+        "ratings": {}
+      },
+      {
+        "number": 29,
+        "station": "Joo Koon",
+        "selection": "17 Food Shop Canteen",
+        "notes": "at the mrt",
+        "picker": "Derhui",
+        "ratings": {}
+      }
+    ]
+  },
+  {
+    "id": "london-overground",
+    "name": "Windrush Line Overground",
+    "displayName": "Windrush Line Overground London",
+    "city": "London",
+    "competitive": true,
+    "stations": [
+      {
+        "number": 1,
+        "station": "Highbury and Islington",
+        "selection": "Le Piche Mignon - Croque Madam",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 1,
+          "Eugene": null,
+          "Thomas": 2
+        },
+        "placePoints": 3
+      },
+      {
+        "number": 2,
+        "station": "Canonbury",
+        "selection": "No 60 Brasserie",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 1,
+          "Thomas": 3
+        },
+        "placePoints": 4
+      },
+      {
+        "number": 3,
+        "station": "Dalston Junction",
+        "selection": "Super Kebab",
+        "link": "https://maps.app.goo.gl/CHAh9LYjLDJrpBTb7",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 8,
+          "Eugene": 7,
+          "Thomas": null
+        },
+        "placePoints": 15
+      },
+      {
+        "number": 4,
+        "station": "Haggerston",
+        "selection": "Mo Mangio (Grumpy Pasta)",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 7,
+          "Eugene": null,
+          "Thomas": 6
+        },
+        "placePoints": 13
+      },
+      {
+        "number": 5,
+        "station": "Hoxton",
+        "selection": "Song Que Cafe",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 5,
+          "Thomas": 5
+        },
+        "placePoints": 10
+      },
+      {
+        "number": 6,
+        "station": "Shoreditch High Street",
+        "selection": "Ho Ko (Char Siew Beigel)",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 6,
+          "Eugene": 4,
+          "Thomas": null
+        },
+        "placePoints": 10
+      },
+      {
+        "number": 7,
+        "station": "Whitechapel",
+        "selection": "Dilpasand Restaurant (Pakistani Chicken)",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 4,
+          "Eugene": null,
+          "Thomas": 4
+        },
+        "placePoints": 8
+      },
+      {
+        "number": 8,
+        "station": "Shadwell",
+        "selection": "Grill Hut London",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 8,
+          "Thomas": 1
+        },
+        "placePoints": 9
+      },
+      {
+        "number": 9,
+        "station": "Wapping",
+        "selection": "Cinnamon Cafe",
+        "link": "https://maps.app.goo.gl/a8G1opNoZ1YGDt286",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 3,
+          "Eugene": 6,
+          "Thomas": null
+        },
+        "placePoints": 9
+      },
+      {
+        "number": 10,
+        "station": "Rotherhite",
+        "selection": "Mayflower Pub (Sticky Toffee Pudding)",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 2,
+          "Eugene": null,
+          "Thomas": 7
+        },
+        "placePoints": 9
+      },
+      {
+        "number": 11,
+        "station": "Canada Water",
+        "selection": "Wally's Jerk and Grill",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 3,
+          "Thomas": 8
+        },
+        "placePoints": 11
+      },
+      {
+        "number": 12,
+        "station": "Surrey Quays",
+        "selection": "SEN RESTAURANT",
+        "link": "https://maps.app.goo.gl/UZyFLkFNyNji2TUN8",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 5,
+          "Eugene": 2,
+          "Thomas": null
+        },
+        "placePoints": 7
+      }
+    ],
+    "totalScores": {
+      "Thomas": 41,
+      "Derhui": 34,
+      "Eugene": 33
+    },
+    "winner": "Eugene"
+  },
+  {
+    "id": "purple-line",
+    "name": "Purple Line",
+    "displayName": "(1) Purple Line",
+    "city": "Singapore",
+    "competitive": true,
+    "stations": [
+      {
+        "number": 1,
+        "station": "Punggol",
+        "selection": "Huang Hong Ji Porridge - Opens 7am",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 3,
+          "Eugene": 3,
+          "Thomas": null
+        },
+        "placePoints": 6
+      },
+      {
+        "number": 2,
+        "station": "Sengkang",
+        "selection": "Lin Yu Mei Sarawak Kolo Mee - Opens 8am",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 2,
+          "Eugene": 1,
+          "Thomas": null
+        },
+        "placePoints": 3
+      },
+      {
+        "number": 3,
+        "station": "Buangkok",
+        "selection": "Chef's Hat was closed. So soybean.com.sg",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 10,
+          "Eugene": null,
+          "Thomas": 10
+        },
+        "placePoints": 20
+      },
+      {
+        "number": 4,
+        "station": "Hougang",
+        "selection": "Al Falah Restaurant",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 8,
+          "Eugene": null,
+          "Thomas": 7
+        },
+        "placePoints": 15
+      },
+      {
+        "number": 5,
+        "station": "Kovan",
+        "selection": "Ding tele",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 6,
+          "Thomas": 6
+        },
+        "placePoints": 12
+      },
+      {
+        "number": 6,
+        "station": "Serangoon",
+        "selection": "Wimbly lu cafe",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 4,
+          "Eugene": null,
+          "Thomas": 5
+        },
+        "placePoints": 9
+      },
+      {
+        "number": 7,
+        "station": "Woodleigh",
+        "selection": "Bida Kitchen Thai Cuisine",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 5,
+          "Eugene": 10,
+          "Thomas": null
+        },
+        "placePoints": 15
+      },
+      {
+        "number": 8,
+        "station": "Potong Pasir",
+        "selection": "The Beef Station",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 7,
+          "Thomas": 3
+        },
+        "placePoints": 10
+      },
+      {
+        "number": 9,
+        "station": "Boon Keng",
+        "selection": "dumpling noodles",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 8,
+          "Thomas": 9
+        },
+        "placePoints": 17
+      },
+      {
+        "number": 10,
+        "station": "Farrer Park",
+        "selection": "Minora Cuisine - Bryani is good",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 7,
+          "Eugene": 5,
+          "Thomas": null
+        },
+        "placePoints": 12
+      },
+      {
+        "number": 11,
+        "station": "Little India",
+        "selection": "chapati",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 4,
+          "Thomas": 4
+        },
+        "placePoints": 8
+      },
+      {
+        "number": 12,
+        "station": "Dhoby Ghaut",
+        "selection": "Tap craft beer",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 6,
+          "Eugene": null,
+          "Thomas": 8
+        },
+        "placePoints": 14
+      },
+      {
+        "number": 13,
+        "station": "Clarke Quay",
+        "selection": "Japanese ice cream",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 9,
+          "Eugene": 9,
+          "Thomas": null
+        },
+        "placePoints": 18
+      },
+      {
+        "number": 14,
+        "station": "Chinatown",
+        "selection": "Famous Lian he claypot rice",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 1,
+          "Eugene": null,
+          "Thomas": 1
+        },
+        "placePoints": 2
+      },
+      {
+        "number": 15,
+        "station": "Outram Park",
+        "selection": "apiary",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 2,
+          "Thomas": 2
+        },
+        "placePoints": 4
+      },
+      {
+        "number": 16,
+        "station": "HarbourFront",
+        "selection": "SF fruit juice",
+        "picker": "Not Assigned",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        },
+        "placePoints": 0
+      }
+    ],
+    "totalScores": {
+      "Derhui": 51,
+      "Thomas": 54,
+      "Eugene": 60
+    },
+    "winner": "Derhui"
+  },
+  {
+    "id": "downtown-line",
+    "name": "Downtown Line",
+    "displayName": "(2) Downtown Line",
+    "city": "Singapore",
+    "competitive": true,
+    "stations": [
+      {
+        "number": 1,
+        "station": "Bukit Panjang",
+        "selection": "ke kou mian",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": 4
+        },
+        "placePoints": 4
+      },
+      {
+        "number": 2,
+        "station": "Cashew",
+        "selection": "Ga-Hock Roti Prata (佳福印度煎饼)",
+        "link": "https://goo.gl/maps/G71pnX4e8tyLtxFi6",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 9,
+          "Eugene": null,
+          "Thomas": 5
+        },
+        "placePoints": 14
+      },
+      {
+        "number": 3,
+        "station": "Hillview",
+        "selection": "lousy prata",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 11,
+          "Eugene": null,
+          "Thomas": null
+        },
+        "placePoints": 11
+      },
+      {
+        "number": 4,
+        "station": "Beauty World",
+        "selection": "Jew Kit Hainanese Chicken Rice (Bukit Timah Soppping Center)",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 6,
+          "Eugene": null,
+          "Thomas": null
+        },
+        "placePoints": 6
+      },
+      {
+        "number": 5,
+        "station": "King Albert Park",
+        "selection": "Eaglewings cafe",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": 11
+        },
+        "placePoints": 11
+      },
+      {
+        "number": 6,
+        "station": "Sixth Avenue",
+        "selection": "Good Good eating house chicken feet mee",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": 6
+        },
+        "placePoints": 6
+      },
+      {
+        "number": 7,
+        "station": "Tan Kah Kee",
+        "selection": "goodburger",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 8,
+          "Eugene": null,
+          "Thomas": null
+        },
+        "placePoints": 8
+      },
+      {
+        "number": 8,
+        "station": "Botanic Gardens",
+        "selection": "Adam Food Centre - Selera Rasa Nasi Lemak",
+        "link": "https://goo.gl/maps/n4sn5TkVByfv9gvv9",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 5,
+          "Eugene": null,
+          "Thomas": 1
+        },
+        "placePoints": 6
+      },
+      {
+        "number": 9,
+        "station": "Stevens",
+        "selection": "Al Borgo Italian Restaurant",
+        "link": "https://maps.app.goo.gl/ovuMBx3NG13B5RyHA",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 7,
+          "Eugene": null,
+          "Thomas": 10
+        },
+        "placePoints": 17
+      },
+      {
+        "number": 10,
+        "station": "Newton",
+        "selection": "Thaid me up",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 3,
+          "Eugene": null,
+          "Thomas": null
+        },
+        "placePoints": 3
+      },
+      {
+        "number": 11,
+        "station": "Little India",
+        "selection": "sky lab cooked food (vadai)",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": 8
+        },
+        "placePoints": 8
+      },
+      {
+        "number": 12,
+        "station": "Rochor",
+        "selection": "Nanyang Culinary Club",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": 7
+        },
+        "placePoints": 7
+      },
+      {
+        "number": 13,
+        "station": "Bugis",
+        "selection": "Tom's palette",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 4,
+          "Eugene": null,
+          "Thomas": null
+        },
+        "placePoints": 4
+      },
+      {
+        "number": 14,
+        "station": "Promenade",
+        "selection": "Dark Gallery",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": 3
+        },
+        "placePoints": 3
+      },
+      {
+        "number": 15,
+        "station": "Bayfront",
+        "selection": "Yardbird Southern Table and Bar",
+        "link": "https://goo.gl/maps/qwaoz51G11ufujyy8",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 1,
+          "Eugene": null,
+          "Thomas": 2
+        },
+        "placePoints": 3
+      },
+      {
+        "number": 16,
+        "station": "Downtown",
+        "selection": "Waa Cow! Marina One",
+        "link": "https://goo.gl/maps/UfZ5cbAMAVNmjLtq6",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 2,
+          "Eugene": null,
+          "Thomas": 9
+        },
+        "placePoints": 11
+      },
+      {
+        "number": 17,
+        "station": "Telok Ayer",
+        "selection": "Madam Ooze",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 10,
+          "Eugene": null,
+          "Thomas": null
+        },
+        "placePoints": 10
+      },
+      {
+        "number": 18,
+        "station": "Chinatown",
+        "selection": "Tong Ah Eating House",
+        "link": "https://www.google.com/search?sxsrf=ALiCzsaPeK6mzwN0iJBe2I980YvLHK2PGA:1672161039192&q=Tong+Ah+Eating+House&ludocid=14287198614481279054&gsas=1&ibp=gwp;0",
+        "notes": "unscored",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 19,
+        "station": "Fort Canning",
+        "selection": "MEMO Cafe",
+        "notes": "unscored",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 20,
+        "station": "Bencoolen",
+        "selection": "The Tea Party Express",
+        "notes": "unscored",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 21,
+        "station": "Jalan Besar",
+        "selection": "The Beef House",
+        "link": "https://g.co/kgs/W9dB5m",
+        "notes": "unscored",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 22,
+        "station": "Bendemeer",
+        "selection": "Simple.簡",
+        "notes": "unscored",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 23,
+        "station": "Geylang Bahru",
+        "selection": "hua ji carrot cake",
+        "notes": "unscored",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 24,
+        "station": "Mattar",
+        "selection": "hup hup Mee Siam",
+        "notes": "unscored",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 25,
+        "station": "MacPherson",
+        "selection": "One Prawn & Co",
+        "link": "https://maps.app.goo.gl/iWXdxbCUUCLYfgWp9",
+        "notes": "unscored",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 26,
+        "station": "Ubi",
+        "selection": "Boon Wah Family Restaurant",
+        "link": "https://maps.app.goo.gl/x",
+        "notes": "unscored",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 27,
+        "station": "Kaki Bukit",
+        "selection": "home cafe",
+        "notes": "unscored",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 28,
+        "station": "Bedok North",
+        "selection": "HORIGINAL BEEF NOODLE (739 Bedok Reservoir)",
+        "link": "https://maps.app.goo.gl/dzZfHWnCKkyV5EiZ7",
+        "notes": "unscored",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 29,
+        "station": "Bedok Reservoir",
+        "selection": "Bedok North 511 hawker (seng kee black chicken herbal soup / tian nan xing minced pork noodles)",
+        "notes": "unscored",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 30,
+        "station": "Tampines West",
+        "selection": "lawa bintang (nasi lemak) or meet and melt (lava toast)",
+        "notes": "unscored",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 31,
+        "station": "EW2 Tampines",
+        "selection": "Fei Lou Fatt - Authentic Prawn Noodle | White Express",
+        "notes": "unscored",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 32,
+        "station": "Tampines East",
+        "selection": "Mahabbah Corner (Kacang Phool)",
+        "link": "https://maps.app.goo.gl/Q2yKhCBqtdAMouND7",
+        "notes": "unscored",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 33,
+        "station": "Upper Changi",
+        "selection": "d'star bistro or gomgom or SUTD canteen",
+        "notes": "unscored",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      },
+      {
+        "number": 34,
+        "station": "Expo",
+        "selection": "TBD",
+        "notes": "unscored",
+        "picker": "N/A",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        }
+      }
+    ],
+    "totalScores": {},
+    "notes": "Eugene's individual ratings were not recorded. Full scoring unavailable."
+  },
+  {
+    "id": "tel-part-1",
+    "name": "Thomson-East Coast Line (Part 1)",
+    "displayName": "(3) TEL Part 1",
+    "city": "Singapore",
+    "competitive": true,
+    "stations": [
+      {
+        "number": 1,
+        "station": "Woodlands North",
+        "selection": "Myanmar Food",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 5,
+          "Eugene": 2,
+          "Thomas": null
+        },
+        "placePoints": 7
+      },
+      {
+        "number": 2,
+        "station": "Woodlands",
+        "selection": "Aysha Food Corner (Prata) https://g.co/kgs/bZvkDtT",
+        "link": "https://g.co/kgs/bZvkDtT",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 6,
+          "Eugene": null,
+          "Thomas": 6
+        },
+        "placePoints": 12
+      },
+      {
+        "number": 3,
+        "station": "Woodlands South",
+        "selection": "Pin Wei Hong Kong Style Chee Cheong Fun",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 10,
+          "Thomas": 10
+        },
+        "placePoints": 20
+      },
+      {
+        "number": 4,
+        "station": "Springleaf",
+        "selection": "928 Ngee Fou Hakka (Ampang) Yong Tou Fou",
+        "link": "https://maps.app.goo.gl/rrNhm8k3X2PN9D7x9",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 4,
+          "Eugene": null,
+          "Thomas": 8
+        },
+        "placePoints": 12
+      },
+      {
+        "number": 5,
+        "station": "Lentor",
+        "selection": "sumo fried hokkien mee",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 6,
+          "Thomas": 5
+        },
+        "placePoints": 11
+      },
+      {
+        "number": 6,
+        "station": "Mayflower",
+        "selection": "FIC (fried ice cream & bites) https://g.co/kgs/AuTKxQz",
+        "link": "https://g.co/kgs/AuTKxQz",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 7,
+          "Eugene": null,
+          "Thomas": 2
+        },
+        "placePoints": 9
+      },
+      {
+        "number": 7,
+        "station": "Bright Hill",
+        "selection": "Cafe Zepping - Ru Rou Fan",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 1,
+          "Eugene": 4,
+          "Thomas": null
+        },
+        "placePoints": 5
+      },
+      {
+        "number": 8,
+        "station": "Upper Thomson",
+        "selection": "nummun Thai kitchen (crab omelette) https://g.co/kgs/KoGeufV",
+        "link": "https://g.co/kgs/KoGeufV",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 3,
+          "Eugene": null,
+          "Thomas": 3
+        },
+        "placePoints": 6
+      },
+      {
+        "number": 9,
+        "station": "Caldecott",
+        "selection": "2612 little Vietnam cuisine (banh mi)",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 5,
+          "Thomas": 7
+        },
+        "placePoints": 12
+      },
+      {
+        "number": 10,
+        "station": "Stevens",
+        "selection": "New Ubin Seafood - Fish Roe with Chinchalot",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 9,
+          "Eugene": 1,
+          "Thomas": null
+        },
+        "placePoints": 10
+      },
+      {
+        "number": 11,
+        "station": "Napier",
+        "selection": "Lad & Co",
+        "link": "https://maps.app.goo.gl/4tYQ5nzxDc8n6qwM6",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 2,
+          "Eugene": null,
+          "Thomas": 4
+        },
+        "placePoints": 6
+      },
+      {
+        "number": 12,
+        "station": "Orchard Blvd",
+        "selection": "Market Blue @ Tanglin Mall - octopus noodle",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 10,
+          "Eugene": 9,
+          "Thomas": null
+        },
+        "placePoints": 19
+      },
+      {
+        "number": 13,
+        "station": "Orchard",
+        "selection": "french fold (crepe with bop ice cream)",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 7,
+          "Thomas": 1
+        },
+        "placePoints": 8
+      },
+      {
+        "number": 14,
+        "station": "Great World",
+        "selection": "Zion road hawker western food (chicken chop)",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 8,
+          "Thomas": 9
+        },
+        "placePoints": 17
+      },
+      {
+        "number": 15,
+        "station": "Havelock",
+        "selection": "Ya Hua Eating House (Bak Kut Teh)",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 8,
+          "Eugene": 3,
+          "Thomas": null
+        },
+        "placePoints": 11
+      },
+      {
+        "number": 16,
+        "station": "Outram Park",
+        "selection": "durian!",
+        "picker": "Not Assigned",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": null,
+          "Thomas": null
+        },
+        "placePoints": 0
+      }
+    ],
+    "totalScores": {
+      "Derhui": 68,
+      "Eugene": 45,
+      "Thomas": 52
+    },
+    "winner": "Eugene"
+  },
+  {
+    "id": "ginza",
+    "name": "Ginza Line",
+    "displayName": "(4) Ginza Line",
+    "city": "Tokyo",
+    "competitive": true,
+    "stations": [
+      {
+        "number": 19,
+        "station": "Asakusa",
+        "selection": "Misojyu (Onigiri)",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 10,
+          "Eugene": null,
+          "Thomas": 11
+        },
+        "placePoints": 21
+      },
+      {
+        "number": 18,
+        "station": "Tawaramachi",
+        "selection": "Freshness Burger",
+        "link": "https://maps.app.goo.gl/gJ1jXfrPUXxjxpMv5",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 5,
+          "Eugene": 5,
+          "Thomas": null
+        },
+        "placePoints": 10
+      },
+      {
+        "number": 17,
+        "station": "Inaricho",
+        "selection": "Cafe Maple",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 7,
+          "Thomas": 6
+        },
+        "placePoints": 13
+      },
+      {
+        "number": 16,
+        "station": "Ueno",
+        "selection": "Metro-An Soba Ueno",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 11,
+          "Eugene": null,
+          "Thomas": 8
+        },
+        "placePoints": 19
+      },
+      {
+        "number": 15,
+        "station": "Ueno-hirokoji",
+        "selection": "Unagi Don",
+        "link": "https://maps.app.goo.gl/AowjRbTB6NCMAH1T7",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 7,
+          "Eugene": 9,
+          "Thomas": null
+        },
+        "placePoints": 16
+      },
+      {
+        "number": 14,
+        "station": "Suehirocho",
+        "selection": "Toritsune Shizendo",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 6,
+          "Thomas": 9
+        },
+        "placePoints": 15
+      },
+      {
+        "number": 13,
+        "station": "Kanda",
+        "selection": "Sangatsu no Mizu - (curry)",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 12,
+          "Eugene": null,
+          "Thomas": 12
+        },
+        "placePoints": 24
+      },
+      {
+        "number": 12,
+        "station": "Mitsukoshimae",
+        "selection": "Fujin Tree COREDO Muromachi Terrace",
+        "link": "https://maps.app.goo.gl/Zwp8jDbPjqgso9829",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 1,
+          "Eugene": 11,
+          "Thomas": null
+        },
+        "placePoints": 12
+      },
+      {
+        "number": 11,
+        "station": "Nihombashi",
+        "selection": "Nihonbashi Nagato",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 1,
+          "Thomas": 2
+        },
+        "placePoints": 3
+      },
+      {
+        "number": 10,
+        "station": "Kyobashi",
+        "selection": "Cheese toast at ラ カンティーヌ セントル or",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 2,
+          "Eugene": null,
+          "Thomas": 3
+        },
+        "placePoints": 5
+      },
+      {
+        "number": 9,
+        "station": "Ginza",
+        "selection": "Bunmeido Cafe Ginza",
+        "link": "https://maps.app.goo.gl/n1YDnSNaiXdmiPry9",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 6,
+          "Eugene": 2,
+          "Thomas": null
+        },
+        "placePoints": 8
+      },
+      {
+        "number": 8,
+        "station": "Shimbashi",
+        "selection": "Miyazawa",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 8,
+          "Thomas": 7
+        },
+        "placePoints": 15
+      },
+      {
+        "number": 7,
+        "station": "Toranomon",
+        "selection": "Crazy Pizza Toranomon",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 8,
+          "Eugene": null,
+          "Thomas": 5
+        },
+        "placePoints": 13
+      },
+      {
+        "number": 6,
+        "station": "Tameike-sanno",
+        "selection": "Chopped Saladday",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 9,
+          "Eugene": 12,
+          "Thomas": null
+        },
+        "placePoints": 21
+      },
+      {
+        "number": 5,
+        "station": "Akasaka-mitsuke",
+        "selection": "Tokyo Oven Akasaka",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 10,
+          "Thomas": 1
+        },
+        "placePoints": 11
+      },
+      {
+        "number": 4,
+        "station": "Aoyama-itchome",
+        "selection": "Chinese Restaurant - Gyoza",
+        "picker": "Eugene",
+        "ratings": {
+          "Derhui": 4,
+          "Eugene": null,
+          "Thomas": 4
+        },
+        "placePoints": 8
+      },
+      {
+        "number": 3,
+        "station": "Gaiemmae",
+        "selection": "Shanghai fried rice",
+        "link": "shang hai lou",
+        "picker": "Thomas",
+        "ratings": {
+          "Derhui": 3,
+          "Eugene": 4,
+          "Thomas": null
+        },
+        "placePoints": 7
+      },
+      {
+        "number": 2,
+        "station": "Omote-sando",
+        "selection": "monsoon cafe",
+        "picker": "Derhui",
+        "ratings": {
+          "Derhui": null,
+          "Eugene": 3,
+          "Thomas": 10
+        },
+        "placePoints": 13
+      }
+    ],
+    "totalScores": {
+      "Derhui": 70,
+      "Thomas": 74,
+      "Eugene": 90
+    },
+    "winner": "Derhui"
+  }
+]

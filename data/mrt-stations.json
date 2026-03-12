@@ -1,0 +1,1213 @@
+[
+  {
+    "name": "Punggol",
+    "line": "NE",
+    "code": "NE17",
+    "lat": 1.4025,
+    "lng": 103.9020
+  },
+  {
+    "name": "Sengkang",
+    "line": "NE",
+    "code": "NE16",
+    "lat": 1.3915,
+    "lng": 103.8955
+  },
+  {
+    "name": "Buangkok",
+    "line": "NE",
+    "code": "NE15",
+    "lat": 1.3831,
+    "lng": 103.8929
+  },
+  {
+    "name": "Hougang",
+    "line": "NE",
+    "code": "NE14",
+    "lat": 1.3712,
+    "lng": 103.8924
+  },
+  {
+    "name": "Kovan",
+    "line": "NE",
+    "code": "NE13",
+    "lat": 1.3601,
+    "lng": 103.8851
+  },
+  {
+    "name": "Serangoon",
+    "line": "NE",
+    "code": "NE12",
+    "lat": 1.3496,
+    "lng": 103.8735
+  },
+  {
+    "name": "Woodleigh",
+    "line": "NE",
+    "code": "NE11",
+    "lat": 1.3392,
+    "lng": 103.8707
+  },
+  {
+    "name": "Potong Pasir",
+    "line": "NE",
+    "code": "NE10",
+    "lat": 1.3314,
+    "lng": 103.8693
+  },
+  {
+    "name": "Boon Keng",
+    "line": "NE",
+    "code": "NE9",
+    "lat": 1.3195,
+    "lng": 103.8617
+  },
+  {
+    "name": "Farrer Park",
+    "line": "NE",
+    "code": "NE8",
+    "lat": 1.3124,
+    "lng": 103.8546
+  },
+  {
+    "name": "Little India",
+    "line": "NE",
+    "code": "NE7",
+    "lat": 1.3065,
+    "lng": 103.8492
+  },
+  {
+    "name": "Dhoby Ghaut",
+    "line": "NE",
+    "code": "NE6",
+    "lat": 1.2990,
+    "lng": 103.8458
+  },
+  {
+    "name": "Clarke Quay",
+    "line": "NE",
+    "code": "NE5",
+    "lat": 1.2885,
+    "lng": 103.8465
+  },
+  {
+    "name": "Chinatown",
+    "line": "NE",
+    "code": "NE4",
+    "lat": 1.2845,
+    "lng": 103.8441
+  },
+  {
+    "name": "Outram Park",
+    "line": "NE",
+    "code": "NE3",
+    "lat": 1.2803,
+    "lng": 103.8396
+  },
+  {
+    "name": "HarbourFront",
+    "line": "NE",
+    "code": "NE1",
+    "lat": 1.2654,
+    "lng": 103.8209
+  },
+  {
+    "name": "Bukit Panjang",
+    "line": "DT",
+    "code": "DT1",
+    "lat": 1.3784,
+    "lng": 103.7496
+  },
+  {
+    "name": "Cashew",
+    "line": "DT",
+    "code": "DT2",
+    "lat": 1.3690,
+    "lng": 103.7645
+  },
+  {
+    "name": "Hillview",
+    "line": "DT",
+    "code": "DT3",
+    "lat": 1.3628,
+    "lng": 103.7675
+  },
+  {
+    "name": "Hume",
+    "line": "DT",
+    "code": "DT4",
+    "lat": 1.3534,
+    "lng": 103.7687
+  },
+  {
+    "name": "Beauty World",
+    "line": "DT",
+    "code": "DT5",
+    "lat": 1.3415,
+    "lng": 103.7759
+  },
+  {
+    "name": "King Albert Park",
+    "line": "DT",
+    "code": "DT6",
+    "lat": 1.3355,
+    "lng": 103.7836
+  },
+  {
+    "name": "Sixth Avenue",
+    "line": "DT",
+    "code": "DT7",
+    "lat": 1.3307,
+    "lng": 103.7972
+  },
+  {
+    "name": "Tan Kah Kee",
+    "line": "DT",
+    "code": "DT8",
+    "lat": 1.3258,
+    "lng": 103.8074
+  },
+  {
+    "name": "Botanic Gardens",
+    "line": "DT",
+    "code": "DT9",
+    "lat": 1.3224,
+    "lng": 103.8153
+  },
+  {
+    "name": "Stevens",
+    "line": "DT",
+    "code": "DT10",
+    "lat": 1.3200,
+    "lng": 103.8260
+  },
+  {
+    "name": "Newton",
+    "line": "DT",
+    "code": "DT11",
+    "lat": 1.3138,
+    "lng": 103.8381
+  },
+  {
+    "name": "Little India",
+    "line": "DT",
+    "code": "DT12",
+    "lat": 1.3065,
+    "lng": 103.8492
+  },
+  {
+    "name": "Rochor",
+    "line": "DT",
+    "code": "DT13",
+    "lat": 1.3037,
+    "lng": 103.8526
+  },
+  {
+    "name": "Bugis",
+    "line": "DT",
+    "code": "DT14",
+    "lat": 1.3009,
+    "lng": 103.8560
+  },
+  {
+    "name": "Promenade",
+    "line": "DT",
+    "code": "DT15",
+    "lat": 1.2934,
+    "lng": 103.8611
+  },
+  {
+    "name": "Bayfront",
+    "line": "DT",
+    "code": "DT16",
+    "lat": 1.2815,
+    "lng": 103.8592
+  },
+  {
+    "name": "Downtown",
+    "line": "DT",
+    "code": "DT17",
+    "lat": 1.2794,
+    "lng": 103.8527
+  },
+  {
+    "name": "Telok Ayer",
+    "line": "DT",
+    "code": "DT18",
+    "lat": 1.2822,
+    "lng": 103.8486
+  },
+  {
+    "name": "Chinatown",
+    "line": "DT",
+    "code": "DT19",
+    "lat": 1.2845,
+    "lng": 103.8441
+  },
+  {
+    "name": "Fort Canning",
+    "line": "DT",
+    "code": "DT20",
+    "lat": 1.2924,
+    "lng": 103.8446
+  },
+  {
+    "name": "Bencoolen",
+    "line": "DT",
+    "code": "DT21",
+    "lat": 1.2985,
+    "lng": 103.8500
+  },
+  {
+    "name": "Jalan Besar",
+    "line": "DT",
+    "code": "DT22",
+    "lat": 1.3054,
+    "lng": 103.8555
+  },
+  {
+    "name": "Bendemeer",
+    "line": "DT",
+    "code": "DT23",
+    "lat": 1.3137,
+    "lng": 103.8630
+  },
+  {
+    "name": "Geylang Bahru",
+    "line": "DT",
+    "code": "DT24",
+    "lat": 1.3214,
+    "lng": 103.8716
+  },
+  {
+    "name": "Mattar",
+    "line": "DT",
+    "code": "DT25",
+    "lat": 1.3269,
+    "lng": 103.8830
+  },
+  {
+    "name": "MacPherson",
+    "line": "DT",
+    "code": "DT26",
+    "lat": 1.3265,
+    "lng": 103.8900
+  },
+  {
+    "name": "Ubi",
+    "line": "DT",
+    "code": "DT27",
+    "lat": 1.3299,
+    "lng": 103.8993
+  },
+  {
+    "name": "Kaki Bukit",
+    "line": "DT",
+    "code": "DT28",
+    "lat": 1.3349,
+    "lng": 103.9087
+  },
+  {
+    "name": "Bedok North",
+    "line": "DT",
+    "code": "DT29",
+    "lat": 1.3344,
+    "lng": 103.9183
+  },
+  {
+    "name": "Bedok Reservoir",
+    "line": "DT",
+    "code": "DT30",
+    "lat": 1.3365,
+    "lng": 103.9322
+  },
+  {
+    "name": "Tampines West",
+    "line": "DT",
+    "code": "DT31",
+    "lat": 1.3457,
+    "lng": 103.9386
+  },
+  {
+    "name": "Tampines",
+    "line": "DT",
+    "code": "DT32",
+    "lat": 1.3545,
+    "lng": 103.9453
+  },
+  {
+    "name": "Tampines East",
+    "line": "DT",
+    "code": "DT33",
+    "lat": 1.3563,
+    "lng": 103.9544
+  },
+  {
+    "name": "Upper Changi",
+    "line": "DT",
+    "code": "DT34",
+    "lat": 1.3415,
+    "lng": 103.9613
+  },
+  {
+    "name": "Expo",
+    "line": "DT",
+    "code": "DT35",
+    "lat": 1.3352,
+    "lng": 103.9617
+  },
+  {
+    "name": "Woodlands North",
+    "line": "TE",
+    "code": "TE1",
+    "lat": 1.4480,
+    "lng": 103.7853
+  },
+  {
+    "name": "Woodlands",
+    "line": "TE",
+    "code": "TE2",
+    "lat": 1.4370,
+    "lng": 103.7866
+  },
+  {
+    "name": "Woodlands South",
+    "line": "TE",
+    "code": "TE3",
+    "lat": 1.4270,
+    "lng": 103.7940
+  },
+  {
+    "name": "Springleaf",
+    "line": "TE",
+    "code": "TE4",
+    "lat": 1.3978,
+    "lng": 103.8188
+  },
+  {
+    "name": "Lentor",
+    "line": "TE",
+    "code": "TE5",
+    "lat": 1.3845,
+    "lng": 103.8363
+  },
+  {
+    "name": "Mayflower",
+    "line": "TE",
+    "code": "TE6",
+    "lat": 1.3717,
+    "lng": 103.8378
+  },
+  {
+    "name": "Bright Hill",
+    "line": "TE",
+    "code": "TE7",
+    "lat": 1.3633,
+    "lng": 103.8329
+  },
+  {
+    "name": "Upper Thomson",
+    "line": "TE",
+    "code": "TE8",
+    "lat": 1.3540,
+    "lng": 103.8335
+  },
+  {
+    "name": "Caldecott",
+    "line": "TE",
+    "code": "TE9",
+    "lat": 1.3374,
+    "lng": 103.8395
+  },
+  {
+    "name": "Mount Pleasant",
+    "line": "TE",
+    "code": "TE10",
+    "lat": 1.3270,
+    "lng": 103.8355
+  },
+  {
+    "name": "Stevens",
+    "line": "TE",
+    "code": "TE11",
+    "lat": 1.3200,
+    "lng": 103.8260
+  },
+  {
+    "name": "Napier",
+    "line": "TE",
+    "code": "TE12",
+    "lat": 1.3067,
+    "lng": 103.8223
+  },
+  {
+    "name": "Orchard Boulevard",
+    "line": "TE",
+    "code": "TE13",
+    "lat": 1.3021,
+    "lng": 103.8283
+  },
+  {
+    "name": "Orchard",
+    "line": "TE",
+    "code": "TE14",
+    "lat": 1.3043,
+    "lng": 103.8322
+  },
+  {
+    "name": "Great World",
+    "line": "TE",
+    "code": "TE15",
+    "lat": 1.2938,
+    "lng": 103.8316
+  },
+  {
+    "name": "Havelock",
+    "line": "TE",
+    "code": "TE16",
+    "lat": 1.2882,
+    "lng": 103.8365
+  },
+  {
+    "name": "Outram Park",
+    "line": "TE",
+    "code": "TE17",
+    "lat": 1.2803,
+    "lng": 103.8396
+  },
+  {
+    "name": "Maxwell",
+    "line": "TE",
+    "code": "TE18",
+    "lat": 1.2796,
+    "lng": 103.8452
+  },
+  {
+    "name": "Shenton Way",
+    "line": "TE",
+    "code": "TE19",
+    "lat": 1.2765,
+    "lng": 103.8505
+  },
+  {
+    "name": "Marina Bay",
+    "line": "TE",
+    "code": "TE20",
+    "lat": 1.2764,
+    "lng": 103.8549
+  },
+  {
+    "name": "Marina South",
+    "line": "TE",
+    "code": "TE21",
+    "lat": 1.2714,
+    "lng": 103.8631
+  },
+  {
+    "name": "Gardens by the Bay",
+    "line": "TE",
+    "code": "TE22",
+    "lat": 1.2795,
+    "lng": 103.8695
+  },
+  {
+    "name": "Tanjong Rhu",
+    "line": "TE",
+    "code": "TE23",
+    "lat": 1.2899,
+    "lng": 103.8733
+  },
+  {
+    "name": "Katong Park",
+    "line": "TE",
+    "code": "TE24",
+    "lat": 1.2973,
+    "lng": 103.8850
+  },
+  {
+    "name": "Tanjong Katong",
+    "line": "TE",
+    "code": "TE25",
+    "lat": 1.3060,
+    "lng": 103.8950
+  },
+  {
+    "name": "Marine Parade",
+    "line": "TE",
+    "code": "TE26",
+    "lat": 1.3030,
+    "lng": 103.9060
+  },
+  {
+    "name": "Marine Terrace",
+    "line": "TE",
+    "code": "TE27",
+    "lat": 1.3070,
+    "lng": 103.9135
+  },
+  {
+    "name": "Siglap",
+    "line": "TE",
+    "code": "TE28",
+    "lat": 1.3110,
+    "lng": 103.9250
+  },
+  {
+    "name": "Bayshore",
+    "line": "TE",
+    "code": "TE29",
+    "lat": 1.3150,
+    "lng": 103.9390
+  },
+  {
+    "name": "Bedok South",
+    "line": "TE",
+    "code": "TE30",
+    "lat": 1.3190,
+    "lng": 103.9460
+  },
+  {
+    "name": "Sungei Bedok",
+    "line": "TE",
+    "code": "TE31",
+    "lat": 1.3240,
+    "lng": 103.9530
+  },
+  {
+    "name": "Pasir Ris",
+    "line": "EW",
+    "code": "EW1",
+    "lat": 1.3732,
+    "lng": 103.9494
+  },
+  {
+    "name": "Tampines",
+    "line": "EW",
+    "code": "EW2",
+    "lat": 1.3545,
+    "lng": 103.9453
+  },
+  {
+    "name": "Simei",
+    "line": "EW",
+    "code": "EW3",
+    "lat": 1.3433,
+    "lng": 103.9533
+  },
+  {
+    "name": "Tanah Merah",
+    "line": "EW",
+    "code": "EW4",
+    "lat": 1.3272,
+    "lng": 103.9464
+  },
+  {
+    "name": "Bedok",
+    "line": "EW",
+    "code": "EW5",
+    "lat": 1.3240,
+    "lng": 103.9300
+  },
+  {
+    "name": "Kembangan",
+    "line": "EW",
+    "code": "EW6",
+    "lat": 1.3210,
+    "lng": 103.9129
+  },
+  {
+    "name": "Eunos",
+    "line": "EW",
+    "code": "EW7",
+    "lat": 1.3198,
+    "lng": 103.9030
+  },
+  {
+    "name": "Paya Lebar",
+    "line": "EW",
+    "code": "EW8",
+    "lat": 1.3176,
+    "lng": 103.8932
+  },
+  {
+    "name": "Aljunied",
+    "line": "EW",
+    "code": "EW9",
+    "lat": 1.3165,
+    "lng": 103.8829
+  },
+  {
+    "name": "Kallang",
+    "line": "EW",
+    "code": "EW10",
+    "lat": 1.3114,
+    "lng": 103.8714
+  },
+  {
+    "name": "Lavender",
+    "line": "EW",
+    "code": "EW11",
+    "lat": 1.3073,
+    "lng": 103.8631
+  },
+  {
+    "name": "Bugis",
+    "line": "EW",
+    "code": "EW12",
+    "lat": 1.3009,
+    "lng": 103.8560
+  },
+  {
+    "name": "City Hall",
+    "line": "EW",
+    "code": "EW13",
+    "lat": 1.2932,
+    "lng": 103.8521
+  },
+  {
+    "name": "Raffles Place",
+    "line": "EW",
+    "code": "EW14",
+    "lat": 1.2839,
+    "lng": 103.8515
+  },
+  {
+    "name": "Tanjong Pagar",
+    "line": "EW",
+    "code": "EW15",
+    "lat": 1.2764,
+    "lng": 103.8467
+  },
+  {
+    "name": "Outram Park",
+    "line": "EW",
+    "code": "EW16",
+    "lat": 1.2803,
+    "lng": 103.8396
+  },
+  {
+    "name": "Tiong Bahru",
+    "line": "EW",
+    "code": "EW17",
+    "lat": 1.2862,
+    "lng": 103.8270
+  },
+  {
+    "name": "Redhill",
+    "line": "EW",
+    "code": "EW18",
+    "lat": 1.2896,
+    "lng": 103.8168
+  },
+  {
+    "name": "Queenstown",
+    "line": "EW",
+    "code": "EW19",
+    "lat": 1.2945,
+    "lng": 103.8060
+  },
+  {
+    "name": "Commonwealth",
+    "line": "EW",
+    "code": "EW20",
+    "lat": 1.3025,
+    "lng": 103.7985
+  },
+  {
+    "name": "Buona Vista",
+    "line": "EW",
+    "code": "EW21",
+    "lat": 1.3074,
+    "lng": 103.7901
+  },
+  {
+    "name": "Dover",
+    "line": "EW",
+    "code": "EW22",
+    "lat": 1.3114,
+    "lng": 103.7787
+  },
+  {
+    "name": "Clementi",
+    "line": "EW",
+    "code": "EW23",
+    "lat": 1.3150,
+    "lng": 103.7652
+  },
+  {
+    "name": "Jurong East",
+    "line": "EW",
+    "code": "EW24",
+    "lat": 1.3332,
+    "lng": 103.7423
+  },
+  {
+    "name": "Chinese Garden",
+    "line": "EW",
+    "code": "EW25",
+    "lat": 1.3424,
+    "lng": 103.7327
+  },
+  {
+    "name": "Lakeside",
+    "line": "EW",
+    "code": "EW26",
+    "lat": 1.3442,
+    "lng": 103.7211
+  },
+  {
+    "name": "Boon Lay",
+    "line": "EW",
+    "code": "EW27",
+    "lat": 1.3385,
+    "lng": 103.7060
+  },
+  {
+    "name": "Pioneer",
+    "line": "EW",
+    "code": "EW28",
+    "lat": 1.3376,
+    "lng": 103.6973
+  },
+  {
+    "name": "Joo Koon",
+    "line": "EW",
+    "code": "EW29",
+    "lat": 1.3279,
+    "lng": 103.6782
+  },
+  {
+    "name": "Gul Circle",
+    "line": "EW",
+    "code": "EW30",
+    "lat": 1.3196,
+    "lng": 103.6607
+  },
+  {
+    "name": "Tuas Crescent",
+    "line": "EW",
+    "code": "EW31",
+    "lat": 1.3210,
+    "lng": 103.6493
+  },
+  {
+    "name": "Tuas West Road",
+    "line": "EW",
+    "code": "EW32",
+    "lat": 1.3300,
+    "lng": 103.6397
+  },
+  {
+    "name": "Tuas Link",
+    "line": "EW",
+    "code": "EW33",
+    "lat": 1.3405,
+    "lng": 103.6368
+  },
+  {
+    "name": "Expo",
+    "line": "EW",
+    "code": "CG1",
+    "lat": 1.3352,
+    "lng": 103.9617
+  },
+  {
+    "name": "Changi Airport",
+    "line": "EW",
+    "code": "CG2",
+    "lat": 1.3574,
+    "lng": 103.9885
+  },
+  {
+    "name": "Dhoby Ghaut",
+    "line": "CC",
+    "code": "CC1",
+    "lat": 1.2990,
+    "lng": 103.8458
+  },
+  {
+    "name": "Bras Basah",
+    "line": "CC",
+    "code": "CC2",
+    "lat": 1.2969,
+    "lng": 103.8508
+  },
+  {
+    "name": "Esplanade",
+    "line": "CC",
+    "code": "CC3",
+    "lat": 1.2937,
+    "lng": 103.8554
+  },
+  {
+    "name": "Promenade",
+    "line": "CC",
+    "code": "CC4",
+    "lat": 1.2934,
+    "lng": 103.8611
+  },
+  {
+    "name": "Nicoll Highway",
+    "line": "CC",
+    "code": "CC5",
+    "lat": 1.2996,
+    "lng": 103.8636
+  },
+  {
+    "name": "Stadium",
+    "line": "CC",
+    "code": "CC6",
+    "lat": 1.3026,
+    "lng": 103.8753
+  },
+  {
+    "name": "Mountbatten",
+    "line": "CC",
+    "code": "CC7",
+    "lat": 1.3062,
+    "lng": 103.8825
+  },
+  {
+    "name": "Dakota",
+    "line": "CC",
+    "code": "CC8",
+    "lat": 1.3084,
+    "lng": 103.8887
+  },
+  {
+    "name": "Paya Lebar",
+    "line": "CC",
+    "code": "CC9",
+    "lat": 1.3176,
+    "lng": 103.8932
+  },
+  {
+    "name": "MacPherson",
+    "line": "CC",
+    "code": "CC10",
+    "lat": 1.3265,
+    "lng": 103.8900
+  },
+  {
+    "name": "Tai Seng",
+    "line": "CC",
+    "code": "CC11",
+    "lat": 1.3359,
+    "lng": 103.8880
+  },
+  {
+    "name": "Bartley",
+    "line": "CC",
+    "code": "CC12",
+    "lat": 1.3422,
+    "lng": 103.8799
+  },
+  {
+    "name": "Serangoon",
+    "line": "CC",
+    "code": "CC13",
+    "lat": 1.3496,
+    "lng": 103.8735
+  },
+  {
+    "name": "Lorong Chuan",
+    "line": "CC",
+    "code": "CC14",
+    "lat": 1.3517,
+    "lng": 103.8642
+  },
+  {
+    "name": "Bishan",
+    "line": "CC",
+    "code": "CC15",
+    "lat": 1.3513,
+    "lng": 103.8491
+  },
+  {
+    "name": "Marymount",
+    "line": "CC",
+    "code": "CC16",
+    "lat": 1.3490,
+    "lng": 103.8393
+  },
+  {
+    "name": "Caldecott",
+    "line": "CC",
+    "code": "CC17",
+    "lat": 1.3374,
+    "lng": 103.8395
+  },
+  {
+    "name": "Bukit Brown",
+    "line": "CC",
+    "code": "CC18",
+    "lat": 1.3340,
+    "lng": 103.8322
+  },
+  {
+    "name": "Botanic Gardens",
+    "line": "CC",
+    "code": "CC19",
+    "lat": 1.3224,
+    "lng": 103.8153
+  },
+  {
+    "name": "Farrer Road",
+    "line": "CC",
+    "code": "CC20",
+    "lat": 1.3173,
+    "lng": 103.8077
+  },
+  {
+    "name": "Holland Village",
+    "line": "CC",
+    "code": "CC21",
+    "lat": 1.3121,
+    "lng": 103.7960
+  },
+  {
+    "name": "Buona Vista",
+    "line": "CC",
+    "code": "CC22",
+    "lat": 1.3074,
+    "lng": 103.7901
+  },
+  {
+    "name": "one-north",
+    "line": "CC",
+    "code": "CC23",
+    "lat": 1.2996,
+    "lng": 103.7874
+  },
+  {
+    "name": "Kent Ridge",
+    "line": "CC",
+    "code": "CC24",
+    "lat": 1.2936,
+    "lng": 103.7847
+  },
+  {
+    "name": "Haw Par Villa",
+    "line": "CC",
+    "code": "CC25",
+    "lat": 1.2827,
+    "lng": 103.7824
+  },
+  {
+    "name": "Pasir Panjang",
+    "line": "CC",
+    "code": "CC26",
+    "lat": 1.2762,
+    "lng": 103.7912
+  },
+  {
+    "name": "Labrador Park",
+    "line": "CC",
+    "code": "CC27",
+    "lat": 1.2722,
+    "lng": 103.8027
+  },
+  {
+    "name": "Telok Blangah",
+    "line": "CC",
+    "code": "CC28",
+    "lat": 1.2707,
+    "lng": 103.8098
+  },
+  {
+    "name": "HarbourFront",
+    "line": "CC",
+    "code": "CC29",
+    "lat": 1.2654,
+    "lng": 103.8209
+  },
+  {
+    "name": "Jurong East",
+    "line": "NS",
+    "code": "NS1",
+    "lat": 1.3332,
+    "lng": 103.7423
+  },
+  {
+    "name": "Bukit Batok",
+    "line": "NS",
+    "code": "NS2",
+    "lat": 1.3490,
+    "lng": 103.7495
+  },
+  {
+    "name": "Bukit Gombak",
+    "line": "NS",
+    "code": "NS3",
+    "lat": 1.3590,
+    "lng": 103.7517
+  },
+  {
+    "name": "Choa Chu Kang",
+    "line": "NS",
+    "code": "NS4",
+    "lat": 1.3854,
+    "lng": 103.7445
+  },
+  {
+    "name": "Yew Tee",
+    "line": "NS",
+    "code": "NS5",
+    "lat": 1.3968,
+    "lng": 103.7474
+  },
+  {
+    "name": "Kranji",
+    "line": "NS",
+    "code": "NS7",
+    "lat": 1.4251,
+    "lng": 103.7620
+  },
+  {
+    "name": "Marsiling",
+    "line": "NS",
+    "code": "NS8",
+    "lat": 1.4328,
+    "lng": 103.7740
+  },
+  {
+    "name": "Woodlands",
+    "line": "NS",
+    "code": "NS9",
+    "lat": 1.4370,
+    "lng": 103.7866
+  },
+  {
+    "name": "Admiralty",
+    "line": "NS",
+    "code": "NS10",
+    "lat": 1.4407,
+    "lng": 103.8009
+  },
+  {
+    "name": "Sembawang",
+    "line": "NS",
+    "code": "NS11",
+    "lat": 1.4491,
+    "lng": 103.8200
+  },
+  {
+    "name": "Canberra",
+    "line": "NS",
+    "code": "NS12",
+    "lat": 1.4432,
+    "lng": 103.8296
+  },
+  {
+    "name": "Yishun",
+    "line": "NS",
+    "code": "NS13",
+    "lat": 1.4294,
+    "lng": 103.8349
+  },
+  {
+    "name": "Khatib",
+    "line": "NS",
+    "code": "NS14",
+    "lat": 1.4172,
+    "lng": 103.8329
+  },
+  {
+    "name": "Yio Chu Kang",
+    "line": "NS",
+    "code": "NS15",
+    "lat": 1.3818,
+    "lng": 103.8449
+  },
+  {
+    "name": "Ang Mo Kio",
+    "line": "NS",
+    "code": "NS16",
+    "lat": 1.3700,
+    "lng": 103.8496
+  },
+  {
+    "name": "Bishan",
+    "line": "NS",
+    "code": "NS17",
+    "lat": 1.3513,
+    "lng": 103.8491
+  },
+  {
+    "name": "Braddell",
+    "line": "NS",
+    "code": "NS18",
+    "lat": 1.3404,
+    "lng": 103.8468
+  },
+  {
+    "name": "Toa Payoh",
+    "line": "NS",
+    "code": "NS19",
+    "lat": 1.3327,
+    "lng": 103.8471
+  },
+  {
+    "name": "Novena",
+    "line": "NS",
+    "code": "NS20",
+    "lat": 1.3204,
+    "lng": 103.8437
+  },
+  {
+    "name": "Newton",
+    "line": "NS",
+    "code": "NS21",
+    "lat": 1.3138,
+    "lng": 103.8381
+  },
+  {
+    "name": "Orchard",
+    "line": "NS",
+    "code": "NS22",
+    "lat": 1.3043,
+    "lng": 103.8322
+  },
+  {
+    "name": "Somerset",
+    "line": "NS",
+    "code": "NS23",
+    "lat": 1.3006,
+    "lng": 103.8388
+  },
+  {
+    "name": "Dhoby Ghaut",
+    "line": "NS",
+    "code": "NS24",
+    "lat": 1.2990,
+    "lng": 103.8458
+  },
+  {
+    "name": "City Hall",
+    "line": "NS",
+    "code": "NS25",
+    "lat": 1.2932,
+    "lng": 103.8521
+  },
+  {
+    "name": "Raffles Place",
+    "line": "NS",
+    "code": "NS26",
+    "lat": 1.2839,
+    "lng": 103.8515
+  },
+  {
+    "name": "Marina Bay",
+    "line": "NS",
+    "code": "NS27",
+    "lat": 1.2764,
+    "lng": 103.8549
+  },
+  {
+    "name": "Marina South Pier",
+    "line": "NS",
+    "code": "NS28",
+    "lat": 1.2714,
+    "lng": 103.8631
+  }
+]
