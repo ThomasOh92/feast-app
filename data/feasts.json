@@ -502,7 +502,8 @@
       "Derhui": 34,
       "Eugene": 33
     },
-    "winner": "Eugene"
+    "winner": "Eugene",
+    "date": "2025-09-19"
   },
   {
     "id": "purple-line",
@@ -1139,7 +1140,8 @@
       }
     ],
     "totalScores": {},
-    "notes": "Eugene's individual ratings were not recorded. Full scoring unavailable."
+    "notes": "Eugene's individual ratings were not recorded. Full scoring unavailable.",
+    "date": "2022-12-27"
   },
   {
     "id": "tel-part-1",
@@ -1351,7 +1353,8 @@
       "Eugene": 45,
       "Thomas": 52
     },
-    "winner": "Eugene"
+    "winner": "Eugene",
+    "date": "2024-09-07"
   },
   {
     "id": "ginza",
@@ -1587,6 +1590,7 @@
       "Thomas": 74,
       "Eugene": 90
     },
-    "winner": "Derhui"
+    "winner": "Derhui",
+    "date": "2025-03-31"
   }
 ]

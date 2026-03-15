@@ -21,12 +21,26 @@ export type Feast = {
   displayName: string;
   city: "Singapore" | "London" | "Tokyo";
   competitive: boolean;
+  date?: string; // ISO date string "YYYY-MM-DD"
   stations: Station[];
   winner?: Participant;
   totalScores?: {
     Thomas?: number;
     Derhui?: number;
     Eugene?: number;
+  };
+};
+
+export type StationMedia = {
+  photos: string[];
+  videos: string[];
+  description: string;
+  comments: { from: string; text: string; date: string }[];
+};
+
+export type TelegramMedia = {
+  [feastId: string]: {
+    stations: { [stationName: string]: StationMedia };
   };
 };
 

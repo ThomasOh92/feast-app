@@ -1,10 +1,21 @@
 import { feasts, getFeastById, getLineColor, getCityFlag, getBestDish, getWorstDish } from "@/lib/feasts";
+import { getStationMedia, hasFeastMedia } from "@/lib/telegram-media";
 import { Station, Participant } from "@/lib/types";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import StationMediaGallery from "@/components/StationMediaGallery";
 
 export function generateStaticParams() {
   return feasts.map((f) => ({ id: f.id }));
+}
+
+function formatDate(dateStr: string) {
+  const d = new Date(dateStr + "T00:00:00");
+  return d.toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
 }
 
 export default async function FeastPage({ params }: { params: Promise<{ id: string }> }) {
@@ -16,16 +27,9 @@ export default async function FeastPage({ params }: { params: Promise<{ id: stri
   const flag = getCityFlag(feast.city);
   const best = getBestDish(feast);
   const worst = getWorstDish(feast);
+  const hasMedia = hasFeastMedia(feast.id);
 
   const participants: Participant[] = ["Thomas", "Derhui", "Eugene"];
-
-  // Group stations by picker
-  const stationsByPicker: Record<string, Station[]> = {};
-  for (const s of feast.stations) {
-    const picker = s.picker;
-    if (!stationsByPicker[picker]) stationsByPicker[picker] = [];
-    stationsByPicker[picker].push(s);
-  }
 
   return (
     <div>
@@ -49,6 +53,9 @@ export default async function FeastPage({ params }: { params: Promise<{ id: stri
         <p className="text-zinc-500">
           {feast.stations.length} stations · {feast.city}
           {feast.competitive ? " · Competitive" : " · Non-competitive"}
+          {feast.date && (
+            <> · <span className="text-zinc-700 font-medium">{formatDate(feast.date)}</span></>
+          )}
         </p>
       </div>
 
@@ -103,16 +110,21 @@ export default async function FeastPage({ params }: { params: Promise<{ id: stri
       {/* Station list */}
       <h2 className="text-xl font-semibold mb-4">Stations</h2>
       <div className="space-y-3 mb-8">
-        {feast.stations.map((station, i) => (
-          <StationCard
-            key={i}
-            station={station}
-            color={color}
-            competitive={feast.competitive}
-            isBest={best?.station === station.station && best?.selection === station.selection}
-            isWorst={worst?.station === station.station && worst?.selection === station.selection}
-          />
-        ))}
+        {feast.stations.map((station, i) => {
+          const media = hasMedia ? getStationMedia(feast.id, station.station) : null;
+          return (
+            <StationCard
+              key={i}
+              station={station}
+              color={color}
+              competitive={feast.competitive}
+              isBest={best?.station === station.station && best?.selection === station.selection}
+              isWorst={worst?.station === station.station && worst?.selection === station.selection}
+              media={media}
+              feastId={feast.id}
+            />
+          );
+        })}
       </div>
 
       {/* Ranking table for competitive feasts */}
@@ -146,29 +158,7 @@ export default async function FeastPage({ params }: { params: Promise<{ id: stri
                       <td className="p-3 font-medium">{s.station}</td>
                       <td className="p-3 text-zinc-600">{s.selection}</td>
                       <td className="p-3">
-                        <span
-                          className="inline-block px-2 py-0.5 rounded-full text-xs font-medium"
-                          style={{
-                            backgroundColor:
-                              s.picker === "Thomas"
-                                ? "#dbeafe"
-                                : s.picker === "Derhui"
-                                ? "#fce7f3"
-                                : s.picker === "Eugene"
-                                ? "#d1fae5"
-                                : "#f4f4f5",
-                            color:
-                              s.picker === "Thomas"
-                                ? "#1e40af"
-                                : s.picker === "Derhui"
-                                ? "#9d174d"
-                                : s.picker === "Eugene"
-                                ? "#065f46"
-                                : "#71717a",
-                          }}
-                        >
-                          {s.picker}
-                        </span>
+                        <PickerBadge picker={s.picker} />
                       </td>
                       <td className="p-3 text-center text-zinc-600">
                         {s.ratings.Derhui ?? "—"}
@@ -191,23 +181,58 @@ export default async function FeastPage({ params }: { params: Promise<{ id: stri
   );
 }
 
+function PickerBadge({ picker }: { picker: Station["picker"] }) {
+  const bg =
+    picker === "Thomas"
+      ? "#dbeafe"
+      : picker === "Derhui"
+      ? "#fce7f3"
+      : picker === "Eugene"
+      ? "#d1fae5"
+      : "#f4f4f5";
+  const fg =
+    picker === "Thomas"
+      ? "#1e40af"
+      : picker === "Derhui"
+      ? "#9d174d"
+      : picker === "Eugene"
+      ? "#065f46"
+      : "#71717a";
+
+  return (
+    <span
+      className="inline-block px-2 py-0.5 rounded-full text-xs font-medium"
+      style={{ backgroundColor: bg, color: fg }}
+    >
+      {picker}
+    </span>
+  );
+}
+
 function StationCard({
   station,
   color,
   competitive,
   isBest,
   isWorst,
+  media,
 }: {
   station: Station;
   color: string;
   competitive: boolean;
   isBest: boolean;
   isWorst: boolean;
+  media: import("@/lib/types").StationMedia | null;
+  feastId: string;
 }) {
   return (
     <div
       className={`border rounded-lg p-4 ${
-        isBest ? "border-green-300 bg-green-50/50" : isWorst ? "border-red-300 bg-red-50/50" : "border-zinc-200"
+        isBest
+          ? "border-green-300 bg-green-50/50"
+          : isWorst
+          ? "border-red-300 bg-red-50/50"
+          : "border-zinc-200"
       }`}
     >
       <div className="flex items-start justify-between">
@@ -228,29 +253,7 @@ function StationCard({
           </div>
         </div>
         <div className="text-right shrink-0 ml-4">
-          <span
-            className="inline-block px-2 py-0.5 rounded-full text-xs font-medium"
-            style={{
-              backgroundColor:
-                station.picker === "Thomas"
-                  ? "#dbeafe"
-                  : station.picker === "Derhui"
-                  ? "#fce7f3"
-                  : station.picker === "Eugene"
-                  ? "#d1fae5"
-                  : "#f4f4f5",
-              color:
-                station.picker === "Thomas"
-                  ? "#1e40af"
-                  : station.picker === "Derhui"
-                  ? "#9d174d"
-                  : station.picker === "Eugene"
-                  ? "#065f46"
-                  : "#71717a",
-            }}
-          >
-            {station.picker}
-          </span>
+          <PickerBadge picker={station.picker} />
         </div>
       </div>
 
@@ -272,6 +275,10 @@ function StationCard({
         >
           View on map &rarr;
         </a>
+      )}
+
+      {media && (
+        <StationMediaGallery media={media} color={color} />
       )}
     </div>
   );

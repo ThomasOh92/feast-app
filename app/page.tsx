@@ -60,6 +60,16 @@ function FeastCard({ feast }: { feast: typeof feasts[number] }) {
 
       <div className="text-sm text-zinc-500 mb-2">
         {feast.stations.length} stations · {feast.city}
+        {feast.date && (
+          <>
+            {" · "}
+            {new Date(feast.date + "T00:00:00").toLocaleDateString("en-GB", {
+              day: "numeric",
+              month: "short",
+              year: "numeric",
+            })}
+          </>
+        )}
       </div>
 
       {feast.competitive && feast.winner && (

@@ -8,7 +8,15 @@ export function getFeastById(id: string): Feast | undefined {
 }
 
 export function getCompetitiveFeasts(): Feast[] {
-  return feasts.filter((f) => f.competitive);
+  return feasts
+    .filter((f) => f.competitive)
+    .sort((a, b) => {
+      // Most recent first; undated feasts go to the bottom
+      if (!a.date && !b.date) return 0;
+      if (!a.date) return 1;
+      if (!b.date) return -1;
+      return b.date.localeCompare(a.date);
+    });
 }
 
 export function getNonCompetitiveFeasts(): Feast[] {
